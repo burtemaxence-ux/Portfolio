@@ -1,4 +1,4 @@
-# Maxence Burté — Portfolio
+# Maxence  / Portfolio
 
 Salut, moi c'est Max 👋 Je crée des applications pour résoudre des problèmes concrets. Je ne suis pas développeur de formation : je définis le besoin, je conçois le produit et je le construis avec **Claude Code**.
 
