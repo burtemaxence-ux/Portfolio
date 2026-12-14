@@ -16,7 +16,9 @@ Salut, moi c'est Max 👋 Je crée des applications pour résoudre des problème
 
 **SaaS de planning et de conformité au droit du travail français**, pour la restauration et le commerce.
 
-![Planning hebdomadaire de Quartzbase, avec des données fictives](quartzbase-planning.png)
+![Tableau de bord Quartzbase](quartzbase-accueil.png)
+
+[quartzbase-accueil.png](https://github.com/burtemaxence-ux/Portfolio/blob/main/quartzbase-accueil.png)
 
 *Version démo, données fictives.*
 
