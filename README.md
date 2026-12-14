@@ -1,49 +1,80 @@
-# Salut, moi c'est Max 👋
+# Maxence Burté — Portfolio
 
-Je crée des applications pour résoudre des problèmes concrets. Je ne suis pas développeur de formation : je conçois et je pilote mes projets avec **Claude Code**.
+Salut, moi c'est Max 👋 Je crée des applications pour résoudre des problèmes concrets. Je ne suis pas développeur de formation : je définis le besoin, je conçois le produit et je le construis avec **Claude Code**.
 
-## Mes applications
+## En un coup d'œil
 
-| Application | À quoi elle sert |
-|---|---|
-| [**Quartzbase**](#-quartzbase) | Planning et conformité au droit du travail pour la restauration |
-| [**Gestion de portefeuille**](#-gestion-de-portefeuille) | Suivre un portefeuille |
-| [**Contacts clients**](#-contacts-clients) | Recevoir des contacts au format VCF et les exporter en CSV |
+| Application | Le problème résolu | Technologies principales |
+|---|---|---|
+| [**Quartzbase**](#-quartzbase) | Faire les plannings d'un restaurant sans enfreindre le Code du travail | Next.js · Supabase · Stripe |
+| [**Budget Perso**](#-budget-perso) | Savoir où part son argent | Next.js · Supabase · Recharts |
+| [**Contacts SMS**](#-contacts-sms) | Transformer des fiches contact en base clients exploitable | Next.js · Supabase · PapaParse |
 
 ---
 
 ## 📅 Quartzbase
 
-Un SaaS de gestion de planning et de conformité au droit du travail français.
+**SaaS de planning et de conformité au droit du travail français**, pour la restauration et le commerce.
 
-- Planning hebdomadaire en glisser-déposer
-- Badgeuse mobile, congés et échanges de services
-- 17 règles de contrôle du Code du travail
-- Récapitulatifs PDF et exports
+![Planning hebdomadaire de Quartzbase, avec des données fictives](quartzbase-planning.png)
 
-**Technologies :** Next.js · TypeScript · Supabase · Stripe · Vercel
+*Version démo, données fictives.*
 
-**Démo :** [côté gérant](https://quartzbase.fr/demo?role=manager) · [côté salarié](https://quartzbase.fr/demo?role=employee)
+- Planning hebdomadaire en glisser-déposer, brouillon puis publication
+- Génération automatique du planning sous contraintes
+- Badgeuse mobile, congés et échanges de services entre collègues
+- 17 règles de contrôle du Code du travail, couvertes par des tests
+- Récapitulatifs PDF, exports et API
 
-<!-- À ajouter : une capture d'écran du planning -->
+**Technologies :** Next.js · TypeScript · Tailwind CSS · Supabase · Stripe · Vercel
 
----
-
-## 💼 Gestion de portefeuille
-
-Une application pour gérer et suivre un portefeuille.
-
-<!-- À compléter : nom, type de portefeuille, 3 fonctions principales, technologies, capture d'écran -->
+**Essayer :** [côté gérant](https://quartzbase.fr/demo?role=manager) · [côté salarié](https://quartzbase.fr/demo?role=employee)
 
 ---
 
-## 📇 Contacts clients
+## 💰 Budget Perso
 
-Une application qui reçoit les contacts de clients sous forme de fichier VCF et les transforme en fichier CSV, lisible dans Excel ou Google Sheets.
+**Application de gestion de budget personnel**, pensée pour le téléphone et installable comme une appli (PWA).
+
+- Plusieurs comptes : courant, espèces, épargne, titres-restaurant
+- Budgets calés sur le jour de la paie
+- Opérations et règles récurrentes
+- Graphiques d'analyse et export des données
 
 ```mermaid
 flowchart LR
-    A[📱 Contact client] --> B[📄 Fichier VCF] --> C[⚙️ Application] --> D[📊 Export CSV]
+    A[💳 Opérations] --> B[🗂️ Catégories] --> C[🎯 Budgets] --> D[📈 Analyses]
 ```
 
-<!-- À compléter : nom, technologies, capture d'écran avec de faux contacts -->
+**Technologies :** Next.js · TypeScript · Tailwind CSS · Recharts · Supabase · Vercel
+
+---
+
+## 📇 Contacts SMS
+
+**Application de gestion de contacts clients et de campagnes SMS.**
+
+- Import de fiches contact (VCF) ou de fichiers CSV
+- Mise au bon format des numéros et gestion des doublons
+- Recherche, ajout et suppression de contacts
+- Export CSV
+- Messages personnalisés avec le prénom, coût estimé avant envoi
+- Désinscription des destinataires par STOP
+
+```mermaid
+flowchart LR
+    A[📄 Fichier VCF ou CSV] --> B[🧹 Nettoyage des numéros] --> C[👥 Base contacts]
+    C --> D[📊 Export CSV]
+    C --> E[💬 Campagne SMS]
+```
+
+**Technologies :** Next.js · TypeScript · Tailwind CSS · Supabase · PapaParse · Vercel
+
+---
+
+## 🛠️ Ma façon de travailler
+
+1. Partir d'un besoin réel
+2. Construire une première version avec Claude Code
+3. Vérifier, auditer, corriger
+4. Mettre en ligne
