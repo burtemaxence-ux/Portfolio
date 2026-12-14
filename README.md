@@ -14,7 +14,7 @@ Salut, moi c'est Max 👋 Je crée des applications pour résoudre des problème
 
 ## 📅 Quartzbase
 
-**SaaS de planning et de conformité au droit du travail français**, pour la restauration et le commerce.
+**Mon projet principal :** un SaaS de planning et de conformité au droit du travail français, pour la restauration et le commerce.
 
 ![Tableau de bord Quartzbase](quartzbase-accueil.png)
 
@@ -22,13 +22,11 @@ Salut, moi c'est Max 👋 Je crée des applications pour résoudre des problème
 
 *Version démo, données fictives.*
 
-- Planning hebdomadaire en glisser-déposer, brouillon puis publication
-- Génération automatique du planning sous contraintes
-- Badgeuse mobile, congés et échanges de services entre collègues
+- Planning hebdomadaire et génération automatique
+- Badgeuse mobile, congés et échanges de services
 - 17 règles de contrôle du Code du travail, couvertes par des tests
-- Récapitulatifs PDF, exports et API
 
-**Technologies :** Next.js · TypeScript · Tailwind CSS · Supabase · Stripe · Vercel
+### 📖 [Découvrir Quartzbase en détail →](QUARTZBASE.md)
 
 **Essayer :** [côté gérant](https://quartzbase.fr/demo?role=manager) · [côté salarié](https://quartzbase.fr/demo?role=employee)
 
